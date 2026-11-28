@@ -6107,5 +6107,79 @@ Geschäftliche Mailadresse: diskussion@agora-hamburg.de</description>
     </podcast:chapters>
   </item>
 
+  
+  <item>
+    <title>Ausbau alternativer Energie | Daniel | 26 S12D1</title>
+    <link>https://youtu.be/qHBlObs6sk0</link>
+    <itunes:subtitle>Daniel und ich diskutieren den Fortschritt im Ausbau von erneuerbaren Energien, ob er schnell genug ist und was weiterhin nötig ist.</itunes:subtitle>
+    <itunes:summary>Daniel und ich diskutieren den Fortschritt im Ausbau von erneuerbaren Energien, ob er schnell genug ist und was weiterhin nötig ist. - 
+  
+  Video unter: https://youtu.be/qHBlObs6sk0 - 
+  
+  Unterstütze das Projekt unter https://www.patreon.com/AGORAHamburg - 
+  
+  Du findest einen Session-Kalender mit allen Sessions unter https://calendar.google.com/calendar/embed?src=agora.hamburg%40gmail.com&amp;amp;ctz=Europe%2FBerlin - 
+  
+  AGORA ist eine Plattform für öffentliche Diskussion, die dazu einlädt, die eigenen Überzeugungen und Argumente vorzustellen, konstruktiv zu hinterfragen und gegebenenfalls weiterzuentwickeln.
+  
+  Ziel der Plattform ist die Schulung kritischen Denkens und argumentativer Techniken, um eine klarere und differenziertere Perspektive auf eigene und gesellschaftlich diskutierte Positionen zu erlangen, sowie die Förderung eines konstruktiven und belebten gesellschaftlichen Diskussionsklimas.
+  
+  Gründer und Leiter der Plattform ist Nathan Buss, studierter Philosoph und Hamburger. - 
+  
+  Youtube: https://www.youtube.com/@AGORAHamburg - 
+  Patreon: https://www.patreon.com/AGORAHamburg - 
+  Instagram: https://www.instagram.com/agora.hamburg/ - 
+  Facebook: https://www.facebook.com/profile.php?id=61550702242106 - 
+  TikTok: https://www.tiktok.com/@agora_hamburg - 
+  Geschäftliche Mailadresse: diskussion@agora-hamburg.de
+  </itunes:summary>
+    <description>Daniel und ich diskutieren den Fortschritt im Ausbau von erneuerbaren Energien, ob er schnell genug ist und was weiterhin nötig ist. - 
+  
+  Video unter: https://youtu.be/qHBlObs6sk0 - 
+  
+  Unterstütze das Projekt unter https://www.patreon.com/AGORAHamburg - 
+  
+  Du findest einen Session-Kalender mit allen Sessions unter https://calendar.google.com/calendar/embed?src=agora.hamburg%40gmail.com&amp;amp;ctz=Europe%2FBerlin - 
+  
+  AGORA ist eine Plattform für öffentliche Diskussion, die dazu einlädt, die eigenen Überzeugungen und Argumente vorzustellen, konstruktiv zu hinterfragen und gegebenenfalls weiterzuentwickeln.
+  
+  Ziel der Plattform ist die Schulung kritischen Denkens und argumentativer Techniken, um eine klarere und differenziertere Perspektive auf eigene und gesellschaftlich diskutierte Positionen zu erlangen, sowie die Förderung eines konstruktiven und belebten gesellschaftlichen Diskussionsklimas.
+  
+  Gründer und Leiter der Plattform ist Nathan Buss, studierter Philosoph und Hamburger. - 
+  
+  Youtube: https://www.youtube.com/@AGORAHamburg - 
+  Patreon: https://www.patreon.com/AGORAHamburg - 
+  Instagram: https://www.instagram.com/agora.hamburg/ - 
+  Facebook: https://www.facebook.com/profile.php?id=61550702242106 - 
+  TikTok: https://www.tiktok.com/@agora_hamburg - 
+  Geschäftliche Mailadresse: diskussion@agora-hamburg.de
+  </description>
+    <pubDate>Fri, 11 Dec 2026 13:00:00 +0200</pubDate>
+    <enclosure url="https://archive.org/download/26-s-12-d-1-sound/26_S12D1_Sound.mp3" length="15623782" type="audio/mpeg" />
+    <guid isPermaLink="false">26-S12D1</guid>
+    <itunes:image href="https://agora-hamburg.github.io/Podcast/Folgenbilder/26_S12D1.jpg" />
+    <itunes:season>2612</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:duration>20:42</itunes:duration>
+    <itunes:keywords>agora, diskussion, erneuerbar, hamburg, klimawandel</itunes:keywords>
+    <podcast:person role="host" href="https://agora-hamburg.de">Nathan Buss</podcast:person>
+    <podcast:person role="guest">Daniel</podcast:person>
+    <podcast:location lat="53.552154325" lon="9.9313210466">Hamburg, Altona</podcast:location>
+    <podcast:funding url="https://www.patreon.com/AGORAHamburg">Unterstütze AGORA auf Patreon</podcast:funding>
+    <podcast:chapters version="1.0">
+      <podcast:chapter start="00:00" title="Einstieg" />
+      <podcast:chapter start="01:04" title="Erwärmung und alternative Energiequellen" />
+      <podcast:chapter start="02:05" title="Müssen wir stärker auf erneuerbare Energien zuarbeiten?" />
+      <podcast:chapter start="04:03" title="Wo stehen wir?" />
+      <podcast:chapter start="06:13" title="Wird es die Wirtschaft lösen?" />
+      <podcast:chapter start="11:58" title="Bereitschaft und Aktivismus" />
+      <podcast:chapter start="15:42" title="Wann merken wir, dass wir was tun müssen?" />
+      <podcast:chapter start="18:22" title="Haben wir es schon gemerkt?" />
+      <podcast:chapter start="20:33" title="Outro" />
+    </podcast:chapters>
+  </item>
+
 </channel>
 </rss>
